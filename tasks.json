@@ -1,0 +1,7 @@
+[
+  {"title": "Update help text", "due_date": "2026-01-10", "completed": false},
+  {"title": "Review onboarding copy", "due_date": "2026-01-12", "completed": false},
+  {"title": "Write release notes", "due_date": "2026-01-15", "completed": false},
+  {"title": "Triage feedback", "due_date": null, "completed": false},
+  {"title": "Fix a typo", "due_date": "2026-01-09", "completed": true}
+]
